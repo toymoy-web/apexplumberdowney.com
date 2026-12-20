@@ -22,7 +22,7 @@
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="#7A1F35" name="theme-color"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -209,6 +209,7 @@
   }
 }
 </script>
+<style id="verified-b12-viewport">@media(max-width:900px){button[data-menu-fit]{display:inline-grid!important;place-items:center;min-width:44px;min-height:44px;padding:7px!important;border-radius:7px;color:#172d43!important;background:#fff!important;border:1px solid #718298!important}button[data-menu-fit]>span:not(.menu-fit-lines){display:none!important}button[data-menu-fit]:before,button[data-menu-fit]:after{content:none!important}button[data-menu-fit] .menu-fit-lines{display:block!important;width:22px;height:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-close-fit]{min-width:44px;min-height:44px}button[data-new-close]{display:block;margin:0 14px 12px auto;padding:8px 12px;background:#fff;color:#172d43;border:1px solid #68788a;border-radius:6px;font-weight:700}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -244,12 +245,12 @@
 <li><a href="/contact/">Contact</a></li>
 <li><a class="nav-cta" href="tel:+17195304349">Call Now</a></li>
 </ul>
-<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle"></button>
+<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle" data-menu-fit="true"><span class="menu-fit-lines" aria-hidden="true"></span></button>
 </div>
 </nav>
 </header>
 <div aria-label="Navigation menu" aria-modal="true" class="mob-drawer" hidden="" id="mob-drawer" role="dialog">
-<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close">✕</button>
+<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close" data-close-fit="true">✕</button>
 <ul role="list">
 <li><a href="/">Home</a></li>
 <li><span class="drawer-label">Top Services</span></li>

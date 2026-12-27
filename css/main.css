@@ -298,3 +298,6 @@ main h1,main h2,main h3,main h4{margin-bottom:14px}
 .resbox .res p{font-size:.95rem;line-height:1.55;margin:0}
 .resbox .resnote{font-size:.9rem;opacity:.85}
 @media(max-width:768px){.resbox .resgrid{grid-template-columns:1fr}}
+
+/* keep tables on the problem pages inside the screen on phones */
+@media (max-width:768px){table.np-fit{min-width:0 !important;width:100% !important;table-layout:auto}table.np-fit th,table.np-fit td{overflow-wrap:anywhere;word-break:normal}}
